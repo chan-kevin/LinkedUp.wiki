@@ -9,10 +9,10 @@ LinkedUp, a LinkedIn clone, is a social media platform that allows user to creat
 ### 3. **Profiles (2 days) - CREATE, READ, UPDATE, DELETE**
 * Users can create profile
 * Users can update/delete their own profile
-### 4. **Connections (2 days) - CRUD**
+### 4. **Connections (2 days) - CREATE, READ, UPDATE, DELETE**
 * Users can connect with other users
 * Users can remove the connection
-### 5. **Posts (1 day) - CRUD**
+### 5. **Posts (1 day) - CREATE, READ, UPDATE, DELETE**
 * Users can create posts
 * Users can update/delete their posts
 ### 6. **Feed (2 days)**
