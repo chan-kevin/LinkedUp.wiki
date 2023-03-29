@@ -17,6 +17,11 @@
 * `DELETE /api/session` - log out
 <br />
 
+### `connections`
+* `POST /api/connections/connecter_id` - connect with another user
+* `DELETE /api/connections/:id` - disconnect with a specific user
+<br />
+
 ### `posts`
 * `GET /api/posts/` - list all posts
 * `GET /api/posts/:id` - get a specific post
