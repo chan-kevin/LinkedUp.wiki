@@ -25,7 +25,7 @@ LinkedUp, a LinkedIn clone, is a social media platform that allows user to creat
 * Users can like/unlike other users' posts
 
 ### 7. **Readme (1 day)**
-* Revise the readme
+* Revise readme
 
 ## Bonus
 ### 1. **Notifications**
