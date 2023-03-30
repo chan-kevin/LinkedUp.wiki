@@ -27,13 +27,14 @@
                 id: 1,
                 body: 'Congrats!',
                 commenterId: 2,
+                postId: 1
             }
         },
         likes: {
             1. {
                 id: 1,
                 likerId: 2,
-                postId: 1,
+                postId: 1
             }
         }
     },
