@@ -19,14 +19,14 @@
             1: {
                 id: 1,
                 body: 'start working at Google!',
-                author_id: 1
+                authorId: 1
             }
         },
         comments: {
             1. {
                 id: 1,
                 body: 'Congrats!',
-                commenter_id: 2,
+                commenterId: 2,
             }
         },
         likes: {
