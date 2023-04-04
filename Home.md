@@ -1,4 +1,4 @@
-[Live Link](https://github.com/kchannn13/LinkedUp)
+[Live Link](https://linkedup-ptj7.onrender.com/)
 
 Welcome to the LinkedUp wiki!
 
