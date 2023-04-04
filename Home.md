@@ -1,3 +1,5 @@
+[Live Link](https://github.com/kchannn13/LinkedUp)
+
 Welcome to the LinkedUp wiki!
 
 + [Feature List](feature-list)
