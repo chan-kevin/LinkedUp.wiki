@@ -1,4 +1,3 @@
-[Live Link](https://github.com/kchannn13/LinkedUp)
 
 # Feature List
 LinkedUp, a LinkedIn clone, is a social media platform that allows user to create profile and connect with each other which may represent real-world professional relationships.
